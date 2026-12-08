@@ -1,0 +1,34 @@
+{
+  "app": "Oyun Sahasi - Topsuz Basketbol Oyunu (Mert Arik)",
+  "exportedAt": "2026-12-08T17:32:41.727Z",
+  "soundEnabled": true,
+  "playerName": "",
+  "totalScore": 0,
+  "completedModules": {
+    "mod1": false,
+    "mod2": false,
+    "mod3": false,
+    "mod4": false
+  },
+  "creativeBonusClaimed": false,
+  "boardIdeas": [
+    {
+      "author": "Moni'nin Arkadaşı (5-A)",
+      "title": "Karsız Kartopu Savaşı",
+      "desc": "Kış gelmese bile yerden hayali kar topları yuvarlar, siperlerin arkasına saklanıp birbirimize görünmez kartopları atardık. Vurulan kişi donmuş taklidi yapardı!",
+      "color": "background-color:#e0f2fe;border-color:#7dd3fc;"
+    },
+    {
+      "author": "Elif S. (5-C)",
+      "title": "Görünmez İp Atlama Yarışı",
+      "desc": "İpimiz olmasaydı iki arkadaş elimizde ip varmış gibi kollarımızı çevirirdik. Ortadaki kişi ritme uyarak zıplardı, ritmi kaçıran yanardı!",
+      "color": "background-color:#fef9c3;border-color:#fde047;"
+    },
+    {
+      "author": "Mert T. (5-B)",
+      "title": "Satürn Yer Çekimi Yakalamacası",
+      "desc": "Hiçbir oyuncak gerekmez! Uzayda yürüyormuş gibi ağır çekimde zıplayarak arkadaşlarımızı yakalamaya çalışırdık.",
+      "color": "background-color:#d1fae5;border-color:#6ee7b7;"
+    }
+  ]
+}
